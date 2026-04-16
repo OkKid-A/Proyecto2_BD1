@@ -1,0 +1,16 @@
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (1, '10 a 14 años', 10, 14, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (2, '15 a 19 años', 15, 19, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (3, '20 a 24 años', 20, 24, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (4, '25 a 29 años', 25, 29, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (5, '30 a 34 años', 30, 34, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (6, '35 a 39 años', 35, 39, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (7, '40 a 44 años', 40, 44, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (8, '45 a 49 años', 45, 49, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (9, '50 a 54 años', 50, 54, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (14, '25a a 39 años', 25, 39, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (15, '40a a 49 años', 40, 49, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (16, '60a a 64 años', 60, 64, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (17, '70a+', 70, NULL, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (18, '50a a 59 años', 50, 59, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (19, '65a a 69 años', 65, 69, FALSE);
+INSERT INTO GrupoEtario (GrupoEtarioID, Nombre, EdadInicio, EdadFin, EsMeses) VALUES (20, '5a a 9 años', 5, 9, FALSE);

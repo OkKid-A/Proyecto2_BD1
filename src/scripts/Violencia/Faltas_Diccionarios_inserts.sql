@@ -1,0 +1,17 @@
+INSERT INTO Sexo (SexoID, Nombre) VALUES (9000, 'Hombres');
+INSERT INTO Sexo (SexoID, Nombre) VALUES (9001, 'Mujeres');
+INSERT INTO GrupoEtnico (GrupoEtnicoID, Nombre) VALUES (9100, 'No indígena');
+INSERT INTO GrupoEtnico (GrupoEtnicoID, Nombre) VALUES (9101, 'Indígena');
+INSERT INTO TipoAreaGeografica (TipoAreaGeograficaID, Nombre) VALUES (9200, 'Urbana');
+INSERT INTO TipoAreaGeografica (TipoAreaGeograficaID, Nombre) VALUES (9201, 'Rural');
+INSERT INTO EstadoConyugal (EstadoConyugalID, Nombre) VALUES (9300, 'Casado(a)');
+INSERT INTO EstadoConyugal (EstadoConyugalID, Nombre) VALUES (9301, 'Soltero(a)');
+INSERT INTO EstadoConyugal (EstadoConyugalID, Nombre) VALUES (9302, 'Unido(a)');
+INSERT INTO EstadoConyugal (EstadoConyugalID, Nombre) VALUES (9303, 'Viudo(a)');
+INSERT INTO EstadoConyugal (EstadoConyugalID, Nombre) VALUES (9304, 'Divorciado(a)');
+INSERT INTO NivelEscolaridad (NivelEscolaridadID, Nombre) VALUES (9400, 'Diversificado');
+INSERT INTO NivelEscolaridad (NivelEscolaridadID, Nombre) VALUES (9401, 'Primaria');
+INSERT INTO NivelEscolaridad (NivelEscolaridadID, Nombre) VALUES (9402, 'Superior');
+INSERT INTO NivelEscolaridad (NivelEscolaridadID, Nombre) VALUES (9403, 'Básico');
+INSERT INTO NivelEscolaridad (NivelEscolaridadID, Nombre) VALUES (9404, 'Preprimaria');
+INSERT INTO NivelEscolaridad (NivelEscolaridadID, Nombre) VALUES (9405, 'Ninguno');

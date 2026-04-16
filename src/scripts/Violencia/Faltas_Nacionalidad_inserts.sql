@@ -1,0 +1,12 @@
+INSERT INTO Nacionalidad (NacionalidadID, Nombre, RegionID) VALUES (1, 'Guatemalteco (a)', 1);
+INSERT INTO Nacionalidad (NacionalidadID, Nombre, RegionID) VALUES (2, 'Extranjero (a)', 1);
+INSERT INTO Nacionalidad (NacionalidadID, Nombre, RegionID) VALUES (3, 'El Salvador', 1);
+INSERT INTO Nacionalidad (NacionalidadID, Nombre, RegionID) VALUES (4, 'Nicaragua', 1);
+INSERT INTO Nacionalidad (NacionalidadID, Nombre, RegionID) VALUES (5, 'Honduras', 1);
+INSERT INTO Nacionalidad (NacionalidadID, Nombre, RegionID) VALUES (6, 'Colombia', 1);
+INSERT INTO Nacionalidad (NacionalidadID, Nombre, RegionID) VALUES (7, 'Estados Unidos de América', 1);
+INSERT INTO Nacionalidad (NacionalidadID, Nombre, RegionID) VALUES (8, 'Canadá', 1);
+INSERT INTO Nacionalidad (NacionalidadID, Nombre, RegionID) VALUES (9, 'México', 1);
+INSERT INTO Nacionalidad (NacionalidadID, Nombre, RegionID) VALUES (10, 'Cuba', 1);
+INSERT INTO Nacionalidad (NacionalidadID, Nombre, RegionID) VALUES (11, 'Belice', 1);
+INSERT INTO Nacionalidad (NacionalidadID, Nombre, RegionID) VALUES (12, 'India', 1);

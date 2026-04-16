@@ -1,0 +1,16 @@
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30000, 'Otros');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30001, 'Lesiones');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30002, 'Toma de muestras');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30003, 'Enfermedad común');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30004, 'Intoxicación');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30005, 'Herida por arma blanca');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30006, 'Herida por arma de fuego');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30007, 'Reconocimiento médico para determinar estado de salud');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30008, 'Embriaguez');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30009, 'Edad cronológica');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30010, 'Aborto');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30011, 'Determinación de uso de drogas, fármacos o estupefacientes');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30012, 'Embarazo');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30013, 'Determinación invalidez');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30014, 'Evaluación psicológica');
+INSERT INTO EvalMedicoLegal (TipoEvalID, Nombre) VALUES (30015, 'Evaluación psiquiátrica');
